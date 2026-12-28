@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://simneticdesign.vercel.app/sitemap.xml
